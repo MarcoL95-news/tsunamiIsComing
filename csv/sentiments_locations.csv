@@ -20,8 +20,8 @@ Fukushima,Fukushima,LOC,0.00000000,0.12195122,de,8.20000000,4332074-0,2112923,P,
 Südinsel,Südinsel,LOC,0.10937500,0.00000000,de,6.40000000,,2182504,T,-43.00000000,171.00000000,OCEANIA,New Zealand,NZ
 Erdbeben vor der Küste,Erdbeben vor der Küste,LOC,0.00000000,0.00000000,de,6.40000000,,0,,,,,,
 Neuseeland,Neuseeland,LOC,0.10937500,0.00000000,de,6.40000000,4041915-0,2186224,A,-42.00000000,174.00000000,OCEANIA,New Zealand,NZ
-Kokain,Kokain,LOC,-0.54687500,0.00000000,de,6.40000000,,0,,,,,,
 Mindanao,Mindanao,LOC,-0.17968750,0.00000000,de,6.40000000,4100996-4,1699597,T,7.66382000,125.13051000,ASIA,Philippines,SEA
+Kokain,Kokain,LOC,-0.54687500,0.00000000,de,6.40000000,,0,,,,,,
 Sulawesi,Sulawesi,LOC,-0.04687500,0.00000000,de,6.40000000,4069884-1,9062340,T,-2.13154000,120.28888000,ASIA,Indonesia,SEA
 Europa,Europa,LOC,-0.30909091,0.00000000,de,5.50000000,4015701-5,6255148,L,48.69096000,9.14062000,EUROPE,Germany,WCE
 Hokkaido,Hokkaido,LOC,0.38181818,0.00000000,de,5.50000000,4095546-1,11257417,L,43.51669000,142.44873000,ASIA,Japan,EAS
@@ -30,14 +30,14 @@ Venezuela,Venezuela,LOC,0.14423077,0.09615385,de,5.20000000,4062512-6,3625428,A,
 Bebens,Bebens,LOC,0.14285714,0.20408163,de,4.90000000,,0,,,,,,
 Italiens,Italiens,LOC,0.15217391,0.00000000,de,4.60000000,,6116880,H,46.36199000,-74.81286000,NORTH-AMERICA,Canada,ENA
 Erdbeben in Japan,Erdbeben in Japan,LOC,-0.15217391,0.00000000,de,4.60000000,,0,,,,,,
-Hamburger Hafen,Hamburger Hafen,LOC,0.00000000,0.00000000,de,4.60000000,,0,,,,,,
 Nepal,Nepal,LOC,0.00000000,0.00000000,de,4.60000000,4041612-4,1282988,A,28.00000000,84.00000000,ASIA,Nepal,TIB
-Pazifischen Feuerring,Pazifischen Feuerring,LOC,-0.15217391,0.00000000,de,4.60000000,,0,,,,,,
+Hamburger Hafen,Hamburger Hafen,LOC,0.00000000,0.00000000,de,4.60000000,,0,,,,,,
 …,…,LOC,-0.15217391,0.43478261,de,4.60000000,,0,,,,,,
 Tsunami-Wellen,Tsunami-Wellen,LOC,-0.15217391,0.00000000,de,4.60000000,,0,,,,,,
-Provinz Sarangani,Provinz Sarangani,LOC,0.00000000,0.00000000,de,4.60000000,,0,,,,,,
+Pazifischen Feuerring,Pazifischen Feuerring,LOC,-0.15217391,0.00000000,de,4.60000000,,0,,,,,,
 Frankreich,Frankreich,LOC,0.00000000,0.21739130,de,4.60000000,4018145-5,3017382,A,46.00000000,2.00000000,EUROPE,France,WCE
 Erdbeben vor der Küste Japans,Erdbeben vor der Küste Japans,LOC,-0.60869565,0.00000000,de,4.60000000,,0,,,,,,
+Provinz Sarangani,Provinz Sarangani,LOC,0.00000000,0.00000000,de,4.60000000,,0,,,,,,
 Asien,Asien,LOC,0.21739130,0.00000000,de,4.60000000,4003217-6,6255147,L,29.84064000,89.29688000,ASIA,China,TIB
 "Erdbeben der Stärke 7,4","Erdbeben der Stärke 7,4",LOC,-0.33720930,0.00000000,de,4.30000000,,0,,,,,,
 Molukkensee,Molukkensee,LOC,0.00000000,0.00000000,de,4.00000000,,0,,,,,,
@@ -155,8 +155,8 @@ Berlin,Berlin,LOC,0.00000000,0.00000000,de,1.00000000,4005728-8,2950159,P,52.524
 AfD-Tsunami,AfD-Tsunami,LOC,0.00000000,0.00000000,de,1.00000000,,0,,,,,,
 Zentralnepal,Zentralnepal,LOC,0.00000000,0.00000000,de,1.00000000,,0,,,,,,
 Sturzflut,Sturzflut,LOC,0.00000000,0.00000000,de,1.00000000,,0,,,,,,
-"Erdbeben der Stärke 7,8","Erdbeben der Stärke 7,8",LOC,0.70000000,0.00000000,de,1.00000000,,0,,,,,,
 Präfektur Kumam…,Präfektur Kumam…,LOC,0.00000000,0.00000000,de,1.00000000,,0,,,,,,
+"Erdbeben der Stärke 7,8","Erdbeben der Stärke 7,8",LOC,0.70000000,0.00000000,de,1.00000000,,0,,,,,,
 Erdbeben vor der Insel Kyushu,Erdbeben vor der Insel Kyushu,LOC,-0.70000000,0.00000000,de,1.00000000,,0,,,,,,
 Tsunami-Warnungen,Tsunami-Warnungen,LOC,0.00000000,0.00000000,de,1.00000000,,0,,,,,,
 Mittelmeerinsel,Mittelmeerinsel,LOC,0.35000000,0.50000000,de,1.00000000,,0,,,,,,
